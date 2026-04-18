@@ -1,0 +1,9 @@
+target/
+*.class
+*.war
+*.jar
+nb-configuration.xml
+nbactions.xml
+.idea/
+*.iml
+*.log
