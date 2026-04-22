@@ -1,9 +1,23 @@
+# NetBeans build output 
 target/
+
+# Compiled Java classes
 *.class
+
+# WAR and JAR files
 *.war
 *.jar
-nb-configuration.xml
-nbactions.xml
+
+# NetBeans specific files 
+# nb-configuration.xml  
+
+# IDE files
 .idea/
 *.iml
+
+# Log files
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db

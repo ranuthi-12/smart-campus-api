@@ -44,6 +44,18 @@ public class SensorResource {
         }
         return Response.ok(sensorList).build();
     }
+    
+    @GET
+    @Path("/{sensorId}")
+    public Response getSensor(@PathParam("sensorId") String sensorId) {
+        Sensor sensor = store.getSensor(sensorId);
+        if (sensor == null) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", "Sensor not found: " + sensorId);
+            return Response.status(Response.Status.NOT_FOUND).entity(error).build();
+        }
+        return Response.ok(sensor).build();
+    }
 
     @POST
     public Response createSensor(Sensor sensor) {
